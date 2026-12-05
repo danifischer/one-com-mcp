@@ -1,0 +1,4 @@
+# Deploy next to bridge.php: block direct access to config and examples.
+<FilesMatch "^bridge\.config.*\.php$">
+    Require all denied
+</FilesMatch>

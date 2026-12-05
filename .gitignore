@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+publish/
+TestResults/
+*.nupkg
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+launchSettings.json
+bridge.config.php
+!bridge.config.example.php

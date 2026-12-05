@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Restore
+        run: dotnet restore OneComMcp.sln
+      - name: Build
+        run: dotnet build OneComMcp.sln --no-restore -c Release
+      - name: Test
+        run: dotnet test OneComMcp.sln --no-build -c Release
+  php-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+      - name: Lint bridge
+        run: |
+          php -l bridge/bridge.php
+          php -l bridge/bridge.config.example.php
