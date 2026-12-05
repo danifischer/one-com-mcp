@@ -5,7 +5,7 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.0.1] - 2026-12-05
+## 0.0.1 - 2026-12-05
 
 Initial release. Early stage: builds and passes the unit tests, but has not yet been run against a real one.com account.
 
@@ -18,5 +18,3 @@ Initial release. Early stage: builds and passes the unit tests, but has not yet 
 - Safety defaults: writes disabled unless `ONECOM_READONLY=false`, remote and local paths confined to configured roots, SFTP host key verification, no plain FTP.
 - Unit tests, CI workflow (build and test on .NET 10, PHP lint), Dependabot configuration.
 - MIT license, security policy, design notes.
-
-[0.0.1]: https://github.com/danifischer/one-com-mcp/releases/tag/v0.0.1
