@@ -8,6 +8,24 @@
     <AssemblyName>onecom-mcp</AssemblyName>
   </PropertyGroup>
 
+  <PropertyGroup Label="Packaging">
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>onecom-mcp</ToolCommandName>
+    <PackageId>Danifischer.OneComMcp</PackageId>
+    <Authors>Daniel Fischer</Authors>
+    <Description>Unofficial MCP server for a one.com web space (not affiliated with one.com): SFTP/FTPS file tools and MySQL tools through a PHP bridge. Runs locally over stdio.</Description>
+    <PackageTags>mcp;modelcontextprotocol;one.com;sftp;ftps;mysql</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/danifischer/one-com-mcp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/danifischer/one-com-mcp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="FluentFTP" Version="55.1.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.0" />
